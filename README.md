@@ -22,6 +22,11 @@ With Fedora:
 $ sudo dnf install python3-varlink
 ```
 
+With openSUSE Tumbleweed:
+```bash
+$ sudo zypper install python3-varlink
+```
+
 With Debian:
 ```bash
 $ sudo apt install python3-varlink
